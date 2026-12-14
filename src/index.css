@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-emerald-deep: #002117;
+  --color-emerald-rich: #064E3B;
+  --color-gold-luminous: #E9C349;
+  --color-gold-warm: #AF8D11;
+
+  --color-dark-primary: #95D3BA;
+  --color-dark-on-primary: #003829;
+  --color-dark-primary-container: #064E3B;
+  --color-dark-on-primary-container: #80BEA6;
+
+  --color-dark-secondary: #E9C349;
+  --color-dark-on-secondary: #3C2F00;
+  --color-dark-secondary-container: #AF8D11;
+  --color-dark-on-secondary-container: #281E00;
+
+  --color-dark-tertiary: #FFB4A9;
+  --color-dark-on-tertiary: #53211B;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+
+  --color-dark-background: #111412;
+  --color-dark-on-background: #E1E3E0;
+  --color-dark-surface: #111412;
+  --color-dark-surface-dim: #111412;
+  --color-dark-surface-bright: #373A38;
+  --color-dark-surface-container-lowest: #0C0F0D;
+  --color-dark-surface-container-low: #191C1B;
+  --color-dark-surface-container: #1D201E;
+  --color-dark-surface-container-high: #272B29;
+  --color-dark-surface-container-highest: #323533;
+  --color-dark-on-surface: #E1E3E0;
+  --color-dark-surface-variant: #404944;
+  --color-dark-on-surface-variant: #BFC9C3;
+  --color-dark-outline: #89938D;
+  --color-dark-outline-variant: #404944;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #111412;
+    color: #E1E3E0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

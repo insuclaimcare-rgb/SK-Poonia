@@ -1,0 +1,722 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Masood FZE — Healthcare Management Administration &amp; Processing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fd1f08df8c956568===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-deep': '#002117',
+        'emerald-rich': '#064E3B',
+        'gold-luminous': '#E9C349',
+        'gold-warm': '#AF8D11',
+        'light-primary': '#003527',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#064E3B',
+        'light-on-primary-container': '#80BEA6',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED65B',
+        'light-on-secondary-container': '#745C00',
+        'light-tertiary': '#4F1F19',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6B342D',
+        'light-on-tertiary-container': '#EA9E93',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF6',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F8FAF6',
+        'light-surface-dim': '#D8DBD7',
+        'light-surface-bright': '#F8FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F1',
+        'light-surface-container': '#ECEEEB',
+        'light-surface-container-high': '#E7E9E5',
+        'light-surface-container-highest': '#E1E3E0',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DBE5DE',
+        'light-on-surface-variant': '#404944',
+        'light-outline': '#707974',
+        'light-outline-variant': '#BFC9C3',
+        'light-inverse-surface': '#2E312F',
+        'light-inverse-on-surface': '#EFF1EE',
+        'light-inverse-primary': '#95D3BA',
+        'dark-primary': '#95D3BA',
+        'dark-on-primary': '#003829',
+        'dark-primary-container': '#064E3B',
+        'dark-on-primary-container': '#80BEA6',
+        'dark-secondary': '#E9C349',
+        'dark-on-secondary': '#3C2F00',
+        'dark-secondary-container': '#AF8D11',
+        'dark-on-secondary-container': '#281E00',
+        'dark-tertiary': '#FFB4A9',
+        'dark-on-tertiary': '#53211B',
+        'dark-tertiary-container': '#6B342D',
+        'dark-on-tertiary-container': '#EA9E93',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E1E3E0',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201E',
+        'dark-surface-container-high': '#272B29',
+        'dark-surface-container-highest': '#323533',
+        'dark-on-surface': '#E1E3E0',
+        'dark-surface-variant': '#404944',
+        'dark-on-surface-variant': '#BFC9C3',
+        'dark-outline': '#89938D',
+        'dark-outline-variant': '#404944',
+        'dark-inverse-surface': '#E1E3E0',
+        'dark-inverse-on-surface': '#2E312F',
+        'dark-inverse-primary': '#2B6954',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-secondary selection:text-dark-on-secondary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Live Webinar Announcement Bar -->
+    <div class="bg-emerald-deep border-b border-dark-primary-container px-gutter-lg py-gutter-sm">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="shrink-0 whitespace-nowrap inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-primary-container text-dark-primary border border-dark-outline-variant">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Live Practical Webinar</span>
+          </span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">
+            90-Minute Healthcare Claims &amp; Revenue Governance Walkthrough — Thursday, 7:00 PM GST
+          </p>
+        </div>
+        <a href="#webinar-register" class="inline-flex items-center gap-gutter-xs text-dark-secondary hover:text-gold-warm transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Includes Free Claims Governance Starter Kit</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-dark-surface-container-lowest/95 border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded bg-emerald-deep border border-dark-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">account_balance</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Al Masood FZE</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-primary">Healthcare Administration</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#problem" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">The Problem</a>
+          <a href="#solution" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">The Solution</a>
+          <a href="#results" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">Results</a>
+          <a href="#faq" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change">FAQ</a>
+        </nav>
+
+        <a href="#webinar-register" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-dark-secondary text-dark-on-secondary hover:bg-gold-warm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary transition-colors duration-state-change ease-state-change shrink-0">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Enroll in Free Live Webinar</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- HERO SECTION (Above the Fold) -->
+      <section class="bg-emerald-deep border-b border-dark-primary-container py-section px-page-margin">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Narrative & Primary CTA -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Hospitals • Insurers &amp; TPAs • Corporate • Staff Training</span>
+              </span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">
+              Precision Healthcare Claims &amp; Administration—Zero Revenue Leakage.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-primary-container max-w-prose text-pretty">
+              Al Masood FZE engineers clean-claim workflows, investigator audit defense, and post-settlement reconciliation for medical institutions, payers, and healthcare operations teams. Join our 90-minute live practical session to see real claim files processed end-to-end.
+            </p>
+
+            <!-- Hero Conversion Focus Box -->
+            <div class="p-gutter-lg rounded-lg bg-dark-surface-container-lowest/90 border border-dark-primary-container flex flex-col gap-gutter-md max-w-2xl">
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <a href="#webinar-register" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-secondary text-dark-on-secondary hover:bg-gold-warm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined" aria-hidden="true">event_available</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Enroll in Free Live Webinar</span>
+                </a>
+
+                <a href="#solution" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded border border-dark-primary text-dark-primary bg-transparent hover:bg-dark-primary-container hover:text-dark-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Inspect 360° Workflow</span>
+                </a>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm border-t border-dark-outline-variant text-dark-on-surface-variant">
+                <span class="inline-flex items-center gap-gutter-xs font-body text-body-md">
+                  <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">verified</span>
+                  <span>100% Free Live Session</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs font-body text-body-md">
+                  <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">description</span>
+                  <span>Real IPD &amp; Pre-Auth Case Files</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs font-body text-body-md">
+                  <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">forum</span>
+                  <span>Live Executive Q&amp;A</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Cinematic Visual & Live Metric Callout -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="relative rounded-xl overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtxYp81l4KpIuRNolXB6dbps8TgikxdiZoVcfNMB8zlvatIgf2w2KX1fQLzxJDsxlCPSiQLIUvVdbtJ_A9YgdLKyT8Ez4NOMJfXSzmmo8K1I3GXThnoz1EmiwKea0wZP0nYDyg9CqQLe5xkvv30DzMni-ktRJ3rnZK5b61B381fRxbi50tFsbbd0yJgvS-nmPBryS-qBxQDiucmhqMJ1GbUpku0ccTgqOA5WZoycSDce30ksCrN4jXYTUG4y_IIp461mQ" alt="Al Masood FZE executive healthcare governance center with deep emerald marble and brushed gold accents" class="w-full h-80 lg:h-96 object-cover" data-stitch-original-src="265ce8fbf78c022f===../../images/hero_emerald_architecture.jpg">
+              <div class="p-gutter-lg bg-dark-surface-container-lowest border-t border-dark-outline-variant grid grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-secondary tabular-nums">98.4%</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">First-pass clean claim rate</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs border-l border-dark-outline-variant pl-gutter-md">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-primary tabular-nums">48 Hrs</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Audit query resolution SLA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 1: THE PROBLEM (Bento Grid) -->
+      <section id="problem" class="bg-dark-surface py-section px-page-margin border-b border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-sm max-w-3xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-secondary">01 • The Operational Problem</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-dark-on-surface text-balance">
+              Why Healthcare Revenue &amp; Claim Settlements Stall
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+              Across hospitals, TPAs, and corporate health desks, fragmented documentation and reactive billing turn earned clinical revenue into delayed or written-off receivables.
+            </p>
+          </div>
+
+          <!-- Problem Bento Grid (Asymmetric 12-col) -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+
+            <!-- Bento Card 1 (7 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-7 h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-secondary tabular-nums">12.5%</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Rejected &amp; Stalled Claim Volume</h3>
+                </div>
+                <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">warning</span>
+              </header>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+                Roughly 1 in 8 processed healthcare claims face repudiation or indefinite pending holds due to missing clinical justification, unsigned IPD notes, or late query responses.
+              </p>
+            </article>
+
+            <!-- Bento Card 2 (5 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-5 h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-secondary tabular-nums">14.0%</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Uncontested Post-Approval Deductions</h3>
+                </div>
+                <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">payments</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Even approved claims lose margin to arbitrary room-rent capping, non-payable consumable disputes, and unverified MOU tariff mismatches.
+              </p>
+            </article>
+
+            <!-- Bento Card 3 (5 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-5 h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-primary tabular-nums">20–30%</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Unsubmitted Eligible Admissions</h3>
+                </div>
+                <span class="material-symbols-outlined text-dark-primary text-headline-md" aria-hidden="true">folder_off</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Mid-sized hospitals and specialty clinics without structured cashless desks miss eligible coverage submissions before patient discharge.
+              </p>
+            </article>
+
+            <!-- Bento Card 4 (7 cols) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-7 h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-primary tabular-nums">70%+</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Reactive Data-Entry Skill Gap</h3>
+                </div>
+                <span class="material-symbols-outlined text-dark-primary text-headline-md" aria-hidden="true">school</span>
+              </header>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+                Over 70% of administrative staff operate at basic portal-upload level—leaving bulk NEFT/UTR reconciliation, 10% TDS Form 26AS matching, and investigator audits unmanaged.
+              </p>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: THE SOLUTION (360° Architecture & Audience Bento) -->
+      <section id="solution" class="bg-dark-surface-container-lowest py-section px-page-margin border-b border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-sm max-w-3xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-secondary">02 • The Al Masood FZE Solution</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-dark-on-surface text-balance">
+              From Reactive Filing to 360° Claims Governance
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+              We replace ad-hoc clerical uploads with a disciplined pre-submission audit, structured payer communication, and automated financial closure.
+            </p>
+          </div>
+
+          <!-- Before vs. After High-Contrast Comparison Bento -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+            <!-- Before Column (5 cols) -->
+            <article class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant">Conventional Clerical Desk</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Before Al Masood FZE</h3>
+                <ul class="flex flex-col gap-gutter-md pt-gutter-sm">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-dark-error shrink-0" aria-hidden="true">close</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Uploads raw PDFs to TPA portals without pre-checking exclusion clauses or physician justification.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-dark-error shrink-0" aria-hidden="true">close</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Hands over original IPD files during field investigator visits without signed chain-of-custody checklists.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-dark-error shrink-0" aria-hidden="true">close</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Treats discharge as the finish line—leaving bulk NEFT credits and 10% TDS deductions unreconciled.</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="rounded-md overflow-hidden border border-dark-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAj6ZmyUGjXFg9ru5QTFr1WLGQMFu65JvshzjavcoRlUxF7rQh61lmBl4gOv2MUMm1nBudCe4fTeoFjt_6GlgYZvfTP0y5bkdHiFpDGoxmzq8uAAqWLRTM4U2QdvLzZSxYG5SGXLHT1XcYVqn0NvStDxf76qMEl50hc-1ODVvQTh8VbH_nyePACigCDm4oFsguFRm-PVlf0xOaq4_O9mfs_ok3rHyuBlXIEgt7nX6Kt94ivrFz9IIH9QtDswmoQ2idW" alt="Executive healthcare administration workspace with emerald leather blotter and gold instruments" class="w-full h-44 object-cover" data-stitch-original-src="b6485bd4eb980c08===../../images/bento_claims_workspace.jpg">
+              </div>
+            </article>
+
+            <!-- After Column (7 cols - Featured Deep Emerald) -->
+            <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-lg bg-emerald-deep border border-dark-secondary">
+              <div class="flex flex-col gap-gutter-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-secondary">Al Masood FZE Standard</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">After: 360° Revenue &amp; Claims Architecture</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md pt-gutter-sm">
+                  <div class="p-gutter-md rounded bg-dark-surface-container-lowest/70 border border-dark-primary-container flex flex-col gap-gutter-xs">
+                    <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">fact_check</span>
+                    <h4 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Pre-Submission Clinical Audit</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">
+                      Every file carries verified Doctor&#39;s DTC, policy-aligned tariff mapping, and pre-empted query evidence before submission.
+                    </p>
+                  </div>
+                  <div class="p-gutter-md rounded bg-dark-surface-container-lowest/70 border border-dark-primary-container flex flex-col gap-gutter-xs">
+                    <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">shield_lock</span>
+                    <h4 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">48-Hour Investigator Defense</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">
+                      Credential verification, protected original IPD custody, and signed audit checklists close field queries within 48 hours.
+                    </p>
+                  </div>
+                  <div class="p-gutter-md rounded bg-dark-surface-container-lowest/70 border border-dark-primary-container flex flex-col gap-gutter-xs">
+                    <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">account_balance_wallet</span>
+                    <h4 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Bulk UTR &amp; 10% TDS Closure</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">
+                      Patient-level breakdown of bulk bank NEFT/UTR settlements paired with Form 26AS TDS verification and ledger closure.
+                    </p>
+                  </div>
+                  <div class="p-gutter-md rounded bg-dark-surface-container-lowest/70 border border-dark-primary-container flex flex-col gap-gutter-xs">
+                    <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">gavel</span>
+                    <h4 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">MOU &amp; Escalation Recovery</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">
+                      Structured Deduction Dispute Memos and regulatory escalation pathways recover unjustified payer short-payments.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-dark-primary-container">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">
+                  See this exact 4-pillar system executed live on real anonymized claim files.
+                </span>
+                <a href="#webinar-register" class="inline-flex items-center gap-gutter-xs text-dark-secondary hover:text-gold-warm transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Reserve Your Seat</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- 4 Stakeholder Pathways Bento -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">local_hospital</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Hospitals &amp; Medical Clinics</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Eliminate unbilled discharges, accelerate cashless desk turnaround, and protect hospital margins from arbitrary deductions.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <a href="#webinar-register" class="inline-flex items-center gap-gutter-xs text-dark-secondary hover:text-gold-warm">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Hospital Track</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">handshake</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Insurers &amp; TPA Partners</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Standardize clean-claim intake, reduce back-and-forth adjudication cycles, and enforce verifiable audit documentation.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <a href="#webinar-register" class="inline-flex items-center gap-gutter-xs text-dark-secondary hover:text-gold-warm">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Payer Track</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">corporate_fare</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Corporate Healthcare Clients</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Streamline group health benefits administration, employee reimbursement advocacy, and quarterly utilization MIS reporting.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <a href="#webinar-register" class="inline-flex items-center gap-gutter-xs text-dark-secondary hover:text-gold-warm">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Corporate Track</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-dark-surface-container-low border border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-dark-secondary text-headline-md" aria-hidden="true">workspace_premium</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Healthcare Staff Training</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Equip billing coordinators, nurses, and graduates with practical 360° claims processing and audit-handling mastery.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant">
+                <a href="#webinar-register" class="inline-flex items-center gap-gutter-xs text-dark-secondary hover:text-gold-warm">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Join Training Track</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 3: THE RESULT & WEBINAR REGISTRATION -->
+      <section id="results" class="bg-dark-surface py-section px-page-margin border-b border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-sm max-w-3xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-secondary">03 • Verified Results</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-dark-on-surface text-balance">
+              Measurable Financial Integrity Across Every Claim Cycle
+            </h2>
+          </div>
+
+          <!-- Results Bento Metrics Row -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full p-gutter-xl rounded-lg bg-emerald-deep border border-dark-primary-container flex flex-col justify-between gap-gutter-md">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-secondary tabular-nums">100%</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">UTR &amp; TDS Traceability</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">
+                  Every bulk bank settlement is mapped down to individual patient ledgers with verified 10% TDS tax reconciliation.
+                </p>
+              </div>
+            </article>
+
+            <article class="h-full p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant flex flex-col justify-between gap-gutter-md">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-secondary tabular-nums">42% Faster</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Discharge-to-Settlement</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Pre-authorized clinical checklists prevent last-hour billing bottlenecks and accelerate patient discharge clearance.
+                </p>
+              </div>
+            </article>
+
+            <article class="h-full p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant flex flex-col justify-between gap-gutter-md">
+              <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-primary tabular-nums">Zero</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Unexplained Write-Offs</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-balance">
+                  Systematic MOU clause defense and Deduction Dispute Memos ensure every short-paid rupee is accounted for.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Webinar Registration Bento Box -->
+          <div id="webinar-register" class="rounded-xl bg-emerald-deep border border-dark-secondary p-gutter-md md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="warning" role="status" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Complimentary Live Workshop</span>
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance">
+                Enroll in the Free Live Webinar
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-primary-container text-pretty">
+                Reserve your seat for our 90-minute live practical walkthrough with Al Masood FZE&#39;s lead claims governance team. All attendees receive our Claims Governance Starter Kit PDF—including sample query responses, tariff audit checklists, and 5 operational AI prompts.
+              </p>
+              <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-dark-primary-container">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-secondary">Next Session: Thursday • 7:00 PM GST • Live Zoom</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">No brokerage • No policy sales • Practical workflows only</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 bg-dark-surface-container-lowest p-gutter-md md:p-gutter-xl rounded-lg border border-dark-outline-variant">
+              <form id="webinar-form" class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="attendee-name" class="font-label text-label-lg text-dark-on-surface">Full Name</label>
+                  <input id="attendee-name" name="name" type="text" required placeholder="Dr. Tariq Al Mansoor" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-secondary focus:ring-1 focus:ring-dark-secondary">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="attendee-email" class="font-label text-label-lg text-dark-on-surface">Work or Personal Email</label>
+                  <input id="attendee-email" name="email" type="email" required placeholder="tariq@alzahrahospital.ae" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-secondary focus:ring-1 focus:ring-dark-secondary">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="attendee-role" class="font-label text-label-lg text-dark-on-surface">Organization / Track</label>
+                  <select id="attendee-role" name="role" class="w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface focus:border-dark-secondary focus:ring-1 focus:ring-dark-secondary">
+                    <option value="hospitals">Hospital or Medical Clinic</option>
+                    <option value="insurers">Insurer or TPA Partner</option>
+                    <option value="corporate">Corporate Healthcare Client</option>
+                    <option value="staff">Healthcare Staff Seeking Training</option>
+                  </select>
+                </div>
+
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-md rounded bg-dark-secondary text-dark-on-secondary hover:bg-gold-warm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg whitespace-nowrap">Enroll in Free Live Webinar</span>
+                </button>
+              </form>
+
+              <div id="webinar-confirmation" hidden class="flex flex-col gap-gutter-md py-gutter-lg text-center items-center">
+                <span class="material-symbols-outlined text-dark-secondary text-display-md" aria-hidden="true">check_circle</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Seat Reserved</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-md">
+                  Your live webinar access link and the Claims Governance Starter Kit PDF have been queued for your inbox.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 4: FREQUENTLY ASKED QUESTIONS -->
+      <section id="faq" class="bg-dark-surface-container-lowest py-section px-page-margin">
+        <div class="max-w-4xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm text-center items-center">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-secondary">Clarifications</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-dark-on-surface">
+              Frequently Asked Questions
+            </h2>
+          </div>
+
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="exclusive-group" class="flex flex-col gap-gutter-sm">
+            <details name="faq-group" open class="group rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Who should attend the Al Masood FZE live webinar?</span>
+                <span class="material-symbols-outlined text-dark-secondary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md border-t border-dark-outline-variant mt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Hospital and clinic administrators, insurer and TPA operations leads, corporate healthcare managers, and healthcare administrative staff looking to master clean-claim workflows and audit readiness.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Is a clinical or medical degree required to master claims administration?</span>
+                <span class="material-symbols-outlined text-dark-secondary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md border-t border-dark-outline-variant mt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  No. Structured claims governance relies on policy-clause literacy, pre-submission checklists, and financial reconciliation—not clinical practice.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Does the session cover investigator audits and 10% TDS reconciliation?</span>
+                <span class="material-symbols-outlined text-dark-secondary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md border-t border-dark-outline-variant mt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Yes. We walk through live examples of investigator credential verification, protected IPD file custody, bulk NEFT/UTR patient mapping, and TDS ledger closure.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg">
+              <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Is there any policy sales or brokerage obligation?</span>
+                <span class="material-symbols-outlined text-dark-secondary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-gutter-md border-t border-dark-outline-variant mt-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                  Zero brokerage and zero policy sales. Al Masood FZE focuses exclusively on healthcare management administration, claims processing governance, and operational training.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-deep border-t border-dark-primary-container py-gutter-xl px-page-margin">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">account_balance</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Al Masood FZE</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">
+          Healthcare Management Administration &amp; Claims Processing Governance
+        </p>
+        <a href="#webinar-register" class="font-label text-label-lg text-dark-secondary hover:text-gold-warm transition-colors duration-state-change">
+          Enroll in Free Live Webinar
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('webinar-form');
+      var confirmation = document.getElementById('webinar-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          form.hidden = true;
+          confirmation.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
